@@ -4,6 +4,7 @@
   "description": "Rehearse API integration behavior against provider twins and inspect what happened before you ship.",
   "author": { "name": "FetchSandbox" },
   "homepage": "https://fetchsandbox.com",
+  "privacyPolicyUrl": "https://fetchsandbox.com/privacy",
   "repository": "https://github.com/fetchsandbox/mcp",
   "license": "MIT"
 }
