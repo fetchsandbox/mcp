@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fetchsandbox": {
+      "type": "http",
+      "url": "https://fetchsandbox.com/mcp/claude"
+    }
+  }
+}
