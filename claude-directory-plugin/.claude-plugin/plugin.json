@@ -1,0 +1,9 @@
+{
+  "name": "fetchsandbox-rehearsal",
+  "version": "0.7.34",
+  "description": "Rehearse API integration behavior against provider twins and inspect what happened before you ship.",
+  "author": { "name": "FetchSandbox" },
+  "homepage": "https://fetchsandbox.com",
+  "repository": "https://github.com/fetchsandbox/mcp",
+  "license": "MIT"
+}
